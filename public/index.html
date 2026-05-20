@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager - Mon Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📋 Gestionnaire de tâches</h1>
+
+    <!-- Login / Register -->
+    <div id="auth-section">
+      <h2>🔐 Connexion / Inscription</h2>
+      <input type="text" id="auth-username" placeholder="Nom d'utilisateur">
+      <input type="password" id="auth-password" placeholder="Mot de passe">
+      <button id="login-btn">Se connecter</button>
+      <button id="register-btn">S'inscrire</button>
+      <div id="auth-error" class="error"></div>
+    </div>
+
+    <!-- Task manager (caché tant que non connecté) -->
+    <div id="tasks-section" style="display: none;">
+      <h2>Bonjour <span id="username-display"></span> !</h2>
+      <form id="task-form">
+        <input type="text" id="task-title" placeholder="Titre de la tâche" required>
+        <textarea id="task-desc" placeholder="Description (optionnelle)"></textarea>
+        <button type="submit">➕ Ajouter une tâche</button>
+      </form>
+
+      <div id="tasks-list">
+        <!-- Les tâches seront chargées ici -->
+      </div>
+      <button id="logout-btn" class="logout">🚪 Se déconnecter</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
